@@ -18,3 +18,4 @@ for d in sorted(glob.glob("replica-*/")):
 print("\n".join(bad) or "all skills ok")
 sys.exit(1 if bad else 0)
 PY
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests
